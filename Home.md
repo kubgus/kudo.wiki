@@ -67,7 +67,7 @@ Kill() // Remove Shape2D instance from memory
 It is a more advanced building block, however, it is still very similar to `Shape2D`.  
 Textures must be stored in a `.png` file in the `Assets` folder
 
-It has **5 public variables** and **1 { get; private set; }** variable:
+It has **5 public variables** and **1 { get; private set; } variable**:
 ```cs
 public Vector2 Position; // X & Y position of the top-left corner
 public Vector2 Scale; // Size of the sprite
@@ -114,3 +114,59 @@ float zoom = 1f // Optional
 
 #### Methods
 `Sprite2D` has **0 public methods**:
+
+## Extenders
+
+### BoxCollider2D
+`BoxCollider2D` extends `Shape2D` and `Sprite2D`.  
+It adds a collider that can detect collision with other `BoxColliders2D`.
+
+It has **4 public variables**:
+```cs
+public dynamic Subject; // Extended object
+public string Tag; // A tag to differentiate between colliders
+public Vector2 ScaleModifier = new(); // Size of collider relative to subject
+public Vector2 PositionModifier = new(); // Position of collider relative to subject
+```
+
+#### Initialization
+`BoxCollider2D` takes **1 compulsory** and **3 optional** argument:
+```cs
+Shape2D shape, // Compulsory
+string tag = "", // Optional
+Vector2 scaleModifier = new(), // Optional
+Vector2 positionModifier = new() // Optional
+```
+
+#### Methods
+`BoxCollider2D` has **1 public method**:
+```cs
+IsColliding(List<string> tags) // Check if colliding with another BoxCollider2D with a certain tag/tags
+```
+
+### Physics2D
+`Physics2D` extends `BoxCollider2D`.  
+It adds physics to a `BoxColliders2D` and its subject.
+
+It has **4 public variables** and **2 { get; private set; } variables**:
+```cs
+public BoxCollider2D Collider { get; private set; } // Affected Collider
+public List<string> Tags { get; private set; } // Collider tags this instance interacts with
+public Vector2 Velocity = new(); // Current velocity
+public Vector2 MaxVelocity = new(15f, 15f); // Terminal velocity (ignored when setting Velocity manually)
+public float Gravity = 0.5f; // Vertical falling velocity increase
+public float Weight = 0.5f; // Horizontal velocity decrease
+```
+
+#### Initialization
+`BoxCollider2D` takes **2 compulsory arguments**:
+```cs
+BoxCollider2D collider, // Compulsory
+List<string> tags // Compulsory
+```
+
+#### Methods
+`BoxCollider2D` has **1 public method**:
+```cs
+Update() // This updates physics (they don't work without it)
+```
