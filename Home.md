@@ -31,6 +31,21 @@ These object types represent a hierarchy of items.
 * BoxCollider2D
 * Physics2D
 
+## Basic Variables
+```cs
+public Color Skybox = Color.White; // Window Background Color
+public Camera ActiveCamera = new(new(),1); // Current Camera
+```
+
+## Basic Methods
+```cs
+Load() // This runs after the game is loaded
+Draw() // This runs before the frame is rendered
+Update() // This runs after the frame is rendered
+KeyDown() // This runs when a key is pressed
+KeyUp() // This runs when a key is released
+```
+
 ## Objects
 
 ### Shape2D
@@ -96,6 +111,8 @@ Kill() // Remove Sprite2D instance from memory
 ### Camera
 `Camera` is an *unrendered* `Object`.
 It is used to capture the scene.
+There can be any number of `Cameras`, however, there is only  
+one `ActiveCamera`. (see Basic Variables)
 
 It has **3 public variables**:
 ```cs
