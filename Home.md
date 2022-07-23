@@ -63,8 +63,9 @@ Kill() // Remove Shape2D instance from memory
 ```
 
 ### Sprite2D
-`Sprite2D` is a *rendered textured* `Object`.  
+`Sprite2D` is a *rendered colorless textured* `Object`.  
 It is a more advanced building block, however, it is still very similar to `Shape2D`.  
+Textures must be stored in a `.png` file in the `Assets` folder
 
 It has **5 public variables** and **1 { get; private set; }** variable:
 ```cs
@@ -91,3 +92,25 @@ string tag = "Sprite2D" // Optional
 ```cs
 Kill() // Remove Sprite2D instance from memory
 ```
+
+### Camera
+`Camera` is an *unrendered* `Object`.
+It is used to capture the scene.
+
+It has **3 public variables**:
+```cs
+public Vector2 Position = new(); // X & Y position of the top-left corner
+public float Rotation; // Rotation around its top-left corner (360 degrees)
+public float Zoom; // Scene scale
+```
+
+#### Initialization
+`Sprite2D` takes **1 compulsory** and **2 optional** argument:
+```cs
+Vector2 position, // Compulsory
+float rotation = 0f, // Optional
+float zoom = 1f // Optional
+```
+
+#### Methods
+`Sprite2D` has **0 public methods**:
