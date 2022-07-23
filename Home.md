@@ -117,7 +117,7 @@ one `ActiveCamera`. (see Basic Variables)
 It has **3 public variables**:
 ```cs
 public Vector2 Position = new(); // X & Y position of the center
-public float Rotation; // Rotation around its top-left corner (360 degrees)
+public float Rotation; // Rotation around the center (360 degrees)
 public float Zoom; // Scene scale
 ```
 
