@@ -37,13 +37,13 @@ public Color Skybox = Color.White; // Window Background Color
 public Camera ActiveCamera = new(new(),1); // Current Camera
 ```
 
-## Basic Methods
+## Basic Void Methods
 ```cs
-Load() // This runs after the game is loaded
-Draw() // This runs before the frame is rendered
-Update() // This runs after the frame is rendered
-KeyDown() // This runs when a key is pressed
-KeyUp() // This runs when a key is released
+Load(); // This runs after the game is loaded
+Draw(); // This runs before the frame is rendered
+Update(); // This runs after the frame is rendered
+KeyDown(); // This runs when a key is pressed
+KeyUp(); // This runs when a key is released
 ```
 
 ## Objects
@@ -72,9 +72,10 @@ string tag = "Shape2D" // Optional
 ```
 
 #### Methods
-`Shape2D` has **1 public method**:
+`Shape2D` has **2 public methods**:
 ```cs
-Kill() // Remove Shape2D instance from memory
+Vector2 Center(); // Get center position of Shape2D instance
+void Kill(); // Remove Shape2D instance from memory
 ```
 
 ### Sprite2D
@@ -103,9 +104,10 @@ string tag = "Sprite2D" // Optional
 ```
 
 #### Methods
-`Sprite2D` has **1 public method**:
+`Sprite2D` has **2 public methods**:
 ```cs
-Kill() // Remove Sprite2D instance from memory
+Vector2 Center(); // Get center position of Sprite2D instance
+void Kill(); // Remove Sprite2D instance from memory
 ```
 
 ### Camera
@@ -158,7 +160,7 @@ Vector2 positionModifier = new() // Optional
 #### Methods
 `BoxCollider2D` has **1 public method**:
 ```cs
-IsColliding(List<string> tags) // Check if colliding with another BoxCollider2D with a certain tag/tags
+bool IsColliding(List<string> tags) // Check if colliding with another BoxCollider2D with a certain tag/tags
 ```
 
 ### Physics2D
@@ -185,5 +187,5 @@ List<string> tags // Compulsory
 #### Methods
 `BoxCollider2D` has **1 public method**:
 ```cs
-Update() // This updates physics (they don't work without it)
+void Update(); // This updates physics (they don't work without it)
 ```
