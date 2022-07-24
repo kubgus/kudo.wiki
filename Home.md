@@ -4,23 +4,19 @@ Welcome to the KudoEngine wiki!
 Everything you need to know to make games with KudoEngine!
 
 ## Object Separation
-Objects in KudoEngine are divided into three categories:
+Objects in KudoEngine are divided into two categories:
 * `Objects`
 * `Extenders`
-* `Miscellaneous`
 
 These object types represent a hierarchy of items.
   
 <img src="https://i.imgur.com/MZdTDyj.png" alt="Object Hierarchy Tree" width="750" />
 <br/><br/>
 
-`Miscellaneous` objects enable functions within the game. They do not directly affect things that happen on screen.  
 `Objects` on the other hand directly affect what happens on screen. `Extenders` expand the behavior of `Objects` and other `Extenders`.  
 <br/>
+***
 
-`Miscellaneous` **Examples:**
-* Vector
-* Log
 
 `Object` **Examples:**
 * Shape2D
