@@ -79,14 +79,14 @@ void Kill(); // Remove Shape2D instance from memory
 It is a more advanced building block, however, it is still very similar to `Shape2D`.  
 Textures must be stored in a `.png` file in the `Assets` folder
 
-It has **5 public variables** and **1 { get; private set; } variable**:
+It has **4 public variables** and **2 { get; private set; } variables**:
 ```cs
 public Vector2 Position; // X & Y position of the top-left corner
 public Vector2 Scale; // Size of the sprite
-public string Directory; // A .png file for the texture (name only)
 public string Tag; // A cosmetic tag for debugging
 public Bitmap Sprite; // A converted .png image for rendering
 
+public string Directory { get; private set; } // A .png file for the texture (name only)
 public bool isAlive { get; private set; } // Check if shape exists
 ```
 
