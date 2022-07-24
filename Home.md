@@ -154,9 +154,10 @@ Vector2 positionModifier = new() // Optional
 ```
 
 #### Methods
-`BoxCollider2D` has **1 public method**:
+`BoxCollider2D` has **2 public methods**:
 ```cs
-bool IsColliding(List<string> tags) // Check if colliding with another BoxCollider2D with a certain tag/tags
+bool IsColliding(List<string>? tags = null); // Check if colliding with another BoxCollider2D with a certain tag/tags
+List<BoxCollider2D> GetCollisions(List<string>? tags = null); // Get all BoxColliders2D this collider is colliding with
 ```
 
 ### Physics2D
