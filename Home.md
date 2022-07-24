@@ -59,7 +59,7 @@ public bool isAlive { get; private set; } // Check if shape exists
 ```
 
 #### Initialization
-`Shape2D` takes **3 compulsory** and **1 optional** argument:
+`Shape2D` takes either **3 compulsory** and **1 optional** argument:
 ```cs
 Vector2 position, // Compulsory
 Vector2 scale, // Compulsory
@@ -91,11 +91,18 @@ public bool isAlive { get; private set; } // Check if shape exists
 ```
 
 #### Initialization
-`Sprite2D` takes **3 compulsory** and **1 optional** argument:
+`Sprite2D` takes either **3 compulsory** and **1 optional** argument:
 ```cs
 Vector2 position, // Compulsory
 Vector2 scale, // Compulsory
 string directory, // Compulsory
+string tag = "Sprite2D" // Optional
+```
+or **3 compulsory** and **1 optional** argument:
+```cs
+Vector2 position, // Compulsory
+Vector2 scale, // Compulsory
+Bitmap sprite, // Compulsory
 string tag = "Sprite2D" // Optional
 ```
 
