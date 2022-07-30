@@ -9,7 +9,7 @@ namespace KudoGame
 {
     internal partial class DemoGame : Kudo
     {
-        public DemoGame() : base(new Vector2(1080, 607), "Kudo Test Demo") { }
+        public DemoGame() : base(new Vector2(512, 512), "Your Title Here!") { }
 
         // CODE HERE! //
     }
