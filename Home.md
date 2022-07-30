@@ -1,6 +1,6 @@
 **Welcome to the KudoEngine wiki!**
 
-## How it Works
+# How it Works
 KudoEngine works with `Objects`. These can be used as a base for other objects - its `Parents`  
 and it itself can be based on other objects - its `Children`.
 <br/><br/>
@@ -11,12 +11,12 @@ Only a `Parent` can read and modify its `Child`'s properties, not the other way 
 <br/><br/>
 <img src="https://i.imgur.com/MliGl2a.png" alt="Kudo Data-Flow Tree" width="200" />
 <br/><br/>
-## Basic Variables
+# Basic Variables
 ```cs
 public Color Skybox = Color.White; // Window Background Color
 public Camera ActiveCamera = new(new(),1); // Current Camera
 ```
-## Basic Methods
+# Basic Methods
 ```cs
 void Load(); // This runs after the game is loaded
 void Draw(); // This runs before the frame is rendered
