@@ -39,10 +39,10 @@ public float Zoom { get; set; }
 
 ### Methods
 ```cs
-public static void write(dynamic message); // Normal Console Log
-public static void mark(dynamic message) // Highlighted Console Log
-public static void warn(dynamic message) // Warning Console Log
-public static void error(dynamic message) // Error Console Log
+static void write(dynamic message); // Normal Console Log
+static void mark(dynamic message); // Highlighted Console Log
+static void warn(dynamic message); // Warning Console Log
+static void error(dynamic message); // Error Console Log
 ```
 
 # Physics2D
