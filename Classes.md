@@ -1,6 +1,6 @@
-## Vector2
-`Vector2` is a data type that stores an `X` and a `Y` value.  
-It is used to represent any 2-dimensional data.
+# BoxCollider2D
+`BoxCollider2D` is always a `Parent` of a `RenderedObject2D`.  
+It adds a collider that can detect collision with other `BoxColliders2D`.
 
 ### Properties
 ```cs
@@ -8,10 +8,26 @@ It is used to represent any 2-dimensional data.
 
 ### Methods
 ```cs
-Vector2 Zero(); // Returns X and Y as 0
+bool IsColliding(List<string>? tags = null); // Check if colliding with another BoxCollider2D with a certain tag/tags
+List<BoxCollider2D> GetCollisions(List<string>? tags = null); // Get all BoxColliders2D this collider is colliding with
 ```
 
-## Log
+# Camera
+`Camera` is an *unrendered* object.
+It is used to capture the scene.
+There can be any number of `Cameras`, however, there is only  
+one `ActiveCamera`. (see [Basic Variables](https://github.com/KudoTeam/KudoEngine/wiki#basic-variables))
+
+### Properties
+```cs
+```
+
+### Methods
+```cs
+// None
+```
+
+# Log
 `Log` is a simple logging system.  
 
 ### Methods
@@ -22,10 +38,63 @@ public static void warn(dynamic message) // Warning Console Log
 public static void error(dynamic message) // Error Console Log
 ```
 
-## SpriteSheet
+# Physics2D
+`Physics2D` is always a `Parent` of a `BoxColliders2D`.  
+It adds physics to a `BoxColliders2D` and its subject.
+
+### Properties
+```cs
+```
+
+### Methods
+```cs
+void Update(); // This updates physics (they don't work without it)
+```
+
+# RenderedObject2D
+`RenderedObject2D` is an *abstract* class.
+It derives `Shape2D`[*](https://github.com/KudoTeam/KudoEngine/wiki#shape2d) and `Sprite2D`[*](https://github.com/KudoTeam/KudoEngine/wiki#sprite2d).
+
+### Properties
+```cs
+```
+
+### Methods
+```cs
+Vector2 Center(); // Get center position of RenderedObject2D instance
+void Kill(); // Remove RenderedObject2D instance from memory
+```
+
+# Shape2D
+`Shape2D` is a class derived from `RenderedObject2D`[*](https://github.com/KudoTeam/KudoEngine/wiki#renderedobject2d).  
+It is the most basic building block of any game made in Kudo.
+
+### Properties
+```cs
+```
+
+### Methods
+```cs
+// Methods in the base class
+```
+
+# Sprite2D
+`Sprite2D` is a class derived from `RenderedObject2D`[*](https://github.com/KudoTeam/KudoEngine/wiki#renderedobject2d).  
+It is a more advanced building block, however, it is still very similar to `Shape2D`.
+
+### Properties
+```cs
+```
+
+### Methods
+```cs
+// Methods in the base class
+```
+
+# SpriteSheet
 `SpriteSheet` is a data type that stores a `Bitmap`.  
 It contains a `Dictionary` called "Map" with names and position and scale values  
-that are used to find textures in the `SpriteSheet`.
+used to find textures in the `SpriteSheet`.
 
 ### Properties
 ```cs
@@ -37,12 +106,9 @@ void AddSprite(string name, Rectangle section); // Add a sprite (section of spri
 Bitmap GetSprite(string name); // Get a sprite by name
 ```
 
-## RenderedObject2D
-`RenderedObject2D` is a 
-
-## Shape2D
-`Shape2D` is a *rendered colored textureless* object.  
-It is the most basic building block of any game made in Kudo.  
+# Vector2
+`Vector2` is a data type that stores an `X` and a `Y` value.  
+It is used to represent any 2-dimensional data.
 
 ### Properties
 ```cs
@@ -50,8 +116,5 @@ It is the most basic building block of any game made in Kudo.
 
 ### Methods
 ```cs
-Vector2 Center(); // Get center position of Shape2D instance
-void Kill(); // Remove Shape2D instance from memory
+Vector2 Zero(); // Returns X and Y as 0
 ```
-
-## Sprite2D
