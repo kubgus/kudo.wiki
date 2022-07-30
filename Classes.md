@@ -1,5 +1,5 @@
 # BoxCollider2D
-`BoxCollider2D` is always a `Parent` of a `RenderedObject2D`[*](https://github.com/KudoTeam/KudoEngine/wiki/Classes#renderedobject2d.  
+`BoxCollider2D` is always a `Parent` of a `RenderedObject2D`[*](https://github.com/KudoTeam/KudoEngine/wiki/Classes#renderedobject2d).  
 It adds a collider that can detect collision with other `BoxColliders2D`.
 
 ### Properties
