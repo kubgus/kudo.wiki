@@ -53,7 +53,7 @@ void Update(); // This updates physics (they don't work without it)
 
 # RenderedObject2D
 `RenderedObject2D` is an *abstract* class.
-It derives `Shape2D`[*](https://github.com/KudoTeam/KudoEngine/wiki#shape2d) and `Sprite2D`[*](https://github.com/KudoTeam/KudoEngine/wiki#sprite2d).
+It derives `Shape2D`[*](https://github.com/KudoTeam/KudoEngine/wiki/Classes#shape2d) and `Sprite2D`[*](https://github.com/KudoTeam/KudoEngine/wiki/Classes#sprite2d).
 
 ### Properties
 ```cs
@@ -66,7 +66,7 @@ void Kill(); // Remove RenderedObject2D instance from memory
 ```
 
 # Shape2D
-`Shape2D` is a class derived from `RenderedObject2D`[*](https://github.com/KudoTeam/KudoEngine/wiki#renderedobject2d).  
+`Shape2D` is a class derived from `RenderedObject2D`[*](https://github.com/KudoTeam/KudoEngine/wiki/Classes#renderedobject2d).  
 It is the most basic building block of any game made in Kudo.
 
 ### Properties
@@ -79,7 +79,7 @@ It is the most basic building block of any game made in Kudo.
 ```
 
 # Sprite2D
-`Sprite2D` is a class derived from `RenderedObject2D`[*](https://github.com/KudoTeam/KudoEngine/wiki#renderedobject2d).  
+`Sprite2D` is a class derived from `RenderedObject2D`[*](https://github.com/KudoTeam/KudoEngine/wiki/Classes#renderedobject2d).  
 It is a more advanced building block, however, it is still very similar to `Shape2D`.
 
 ### Properties
