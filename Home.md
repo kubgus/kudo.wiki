@@ -1,4 +1,4 @@
-# Welcome to the KudoEngine wiki!
+**Welcome to the KudoEngine wiki!**
 
 KudoEngine works with `Objects`. These can be used as a base for other objects - its `Parents`  
 and it itself can be based on other objects - its `Children`.
