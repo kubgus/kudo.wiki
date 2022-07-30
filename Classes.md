@@ -37,6 +37,9 @@ void AddSprite(string name, Rectangle section); // Add a sprite (section of spri
 Bitmap GetSprite(string name); // Get a sprite by name
 ```
 
+## RenderedObject2D
+`RenderedObject2D` is a 
+
 ## Shape2D
 `Shape2D` is a *rendered colored textureless* object.  
 It is the most basic building block of any game made in Kudo.  
@@ -50,3 +53,5 @@ It is the most basic building block of any game made in Kudo.
 Vector2 Center(); // Get center position of Shape2D instance
 void Kill(); // Remove Shape2D instance from memory
 ```
+
+## Sprite2D
