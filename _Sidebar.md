@@ -2,6 +2,6 @@
 
 ***
 <br/>
-*“I'm a sidebar and I'm here to remind you to have a good day!”*  
+“I'm a sidebar and I'm here to remind you to have a good day!”
 
 <br/><br/>
