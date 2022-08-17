@@ -14,7 +14,9 @@ Only a `Parent` can read and modify its `Child`'s properties, not the other way 
 # Basic Variables
 ```cs
 public Color Skybox = Color.White; // Window Background Color
-public Camera ActiveCamera = new(new(),1); // Current Camera
+public Camera ActiveCamera = new(new()); // Current Camera
+public int Frame { get; private set; } = 0; // Current game window frame
+public Time Time { get; private set; } = new(); // Global game timer
 ```
 # Basic Methods
 ```cs
