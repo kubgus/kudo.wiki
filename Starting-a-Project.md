@@ -1,17 +1,51 @@
-*This page is in progress*
+**How to Start a Project with KudoEngine:**
 
-Download the `KudoEngine` Library and start your project!
-
+1. Create a new `Console App` project in your solution
+2. Download the latest release of the [KudoEngine Library](https://github.com/KudoTeam/KudoEngine/releases) (you need access)
+3. [Install KudoEngine](https://github.com/KudoTeam/Info/wiki/Installing-KudoEngine) 
+4. Return to your project
+5. `Program.cs`
 ```cs
 using KudoEngine;
 
 namespace KudoGame
 {
-    internal partial class DemoGame : Kudo
+    class Program
     {
-        public DemoGame() : base(new Vector2(512, 512), "Your Title Here!") { }
-
-        // CODE HERE! //
+        static void Main()
+        {
+            YourGame _ = new();
+        }
     }
 }
+```
+6. Create `YourGame.cs` (name it however you want)
+```cs
+using KudoEngine;
+
+namespace KudoGame
+{
+    internal class YourGame : Kudo
+    {
+        public YourGame() : base(new Vector2(512, 512), "Your Title Here!") { }
+
+        // CODE START //
+
+        public override void Load()
+        {
+            
+        }
+
+        public override void Update()
+        {
+            
+        }
+    }
+}
+```
+7. Customise your game
+```cs
+                         /*  ↓ Window Size ↓  */  /*  ↓ Window Title ↓  */
+public YourGame() : base(new Vector2(1000, 625), "A very cool game title!") { /* Nothing goes here! */ }
+/* ↓ Write Code Below ↓ */
 ```
