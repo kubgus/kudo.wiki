@@ -1,3 +1,3 @@
-Last Updated: **30/7/2022**  
+Last Updated: **17/8/2022**  
 Creator: [gustafik.com](https://gustafik.com/)  
-Report issues [here](https://github.com/KudoTeam/KudoEngine/issues)!
+Report issues [here](https://github.com/kubgus/KudoEngine/issues)!
