@@ -1,3 +1,6 @@
+![Development Stopped](https://img.shields.io/badge/Development-Stopped-red) <br>
+`Engine Discontinued - Wiki inaccuracies expected`
+
 **Welcome to the KudoEngine wiki!**
 
 # How it Works
