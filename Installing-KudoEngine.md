@@ -1,6 +1,7 @@
 [← Back](https://github.com/KudoTeam/Info/wiki/Starting-a-Project)
 
 **How to install the KudoEngine package:**
+  
 1. Right-click `Dependencies` and select "Manage NuGet Packages..." <br/><br/> ![image](https://user-images.githubusercontent.com/53797257/182155971-93ed39cf-deda-44aa-9040-f86c96c6eb4a.png) <br/><br/>
 1. Press the gear icon in the top-right corner <br/><br/> ![image](https://user-images.githubusercontent.com/53797257/182156458-beabc11a-a4c0-4e08-829d-8ece1aa6dc13.png) <br/><br/>
 1. Press the plus icon in the top right corner
@@ -12,12 +13,12 @@
 [Back to Top](https://github.com/KudoTeam/Info/wiki/Installing-KudoEngine)
 
 <br/><br/>
-`.csproj`
+
+## In case you get an error:
+Change these values in your `.csproj` file and repeat the whole process again.
 ```csproj
 # ↑ CODE ↑ #
 <OutputType>WinExe</OutputType>
 <TargetFramework>net6.0-windows</TargetFramework>
 # ↓ CODE ↓ #
 ```
-
-
