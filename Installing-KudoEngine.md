@@ -15,6 +15,7 @@
 `.csproj`
 ```csproj
 # ↑ CODE ↑ #
+<OutputType>WinExe</OutputType>
 <TargetFramework>net6.0-windows</TargetFramework>
 # ↓ CODE ↓ #
 ```
