@@ -2,7 +2,7 @@ Things that don't have their own category.
 
 # Additional Methods
 ```cs
-static Bitmap BitmapFromFile(string filename) // Creates a Bitmap from a .png file in the `Assets` folder
+static Bitmap BitmapFromFile(string filename); // Creates a Bitmap from a .png file in the `Assets` folder
 static float DegreesFromRadians(float value); // Convert a radian value to degrees
 static float RadiansFromDegrees(float value); // Convert angle in degrees to a radian value
 ```
