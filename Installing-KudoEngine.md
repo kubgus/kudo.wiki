@@ -14,7 +14,7 @@
 
 <br/><br/>
 
-## In case you get an error:
+## In case you get an error
 Change these values in your `.csproj` file and repeat the whole process again.
 ```csproj
 # ↑ CODE ↑ #
