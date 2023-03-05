@@ -1,4 +1,4 @@
-[← Back](https://github.com/KudoTeam/Info/wiki/Starting-a-Project)
+[← Back](https://github.com/kubgus/KudoEngine/wiki/Starting-a-Project)
 
 **How to install the KudoEngine package:**
   
