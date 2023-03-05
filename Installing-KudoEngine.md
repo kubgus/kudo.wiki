@@ -19,6 +19,6 @@ Change these values in your `.csproj` file and repeat the whole process again.
 ```csproj
 # ↑ CODE ↑ #
 <OutputType>WinExe</OutputType>
-<TargetFramework>net6.0-windows</TargetFramework>
+<TargetFramework>net7.0-windows</TargetFramework>
 # ↓ CODE ↓ #
 ```
