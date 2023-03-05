@@ -127,6 +127,15 @@ Vector2 Center(); // Get center position of RenderedObject2D instance
 void Kill(); // Remove RenderedObject2D instance from memory
 ```
 
+# ScriptBehaviour
+`ScriptBehaviour` is an abstract class that is used to create scripts for your Kudo Games. They contain virtual event methods that you can use to run scripts.
+
+### Methods
+```cs
+public virtual void Draw();
+public virtual void Update();
+```
+
 # Shape2D
 `Shape2D` is a class derived from `RenderedObject2D`[*](https://github.com/KudoTeam/Documentation/wiki/Classes#renderedobject2d).  
 It is the most basic building block of any game made in Kudo.
