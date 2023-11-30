@@ -1,6 +1,14 @@
-**How to Start a Project with KudoEngine:**
+## Update 2023:
+Add the following line to your `csproj` file:
+```csproj
+<UseWindowsForms>true</UseWindowsForms>
+```
+
+<br>
 
 <p align="right">Kudo now uses .NET 7.0</p>
+
+**How to Start a Project with KudoEngine:**
 
 1. Create a new `Console App` project in your solution 
 2. Download the latest release of the [KudoEngine Library](https://github.com/KudoTeam/KudoEngine/releases) (you need access)
